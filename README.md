@@ -50,7 +50,7 @@ Since red occupies both ends of the OpenCV hue spectrum, two separate HSV masks 
 
 ### Proportional Steering
 
-The original robot uses proportional control to continuously adjust its heading based on the horizontal position of the ball within the camera frame.
+The robot uses proportional control to continuously adjust its heading based on the horizontal position of the ball within the camera frame.
 
 The horizontal tracking error is calculated using:
 
@@ -115,7 +115,7 @@ The current Python implementation uses the following configurable parameters.
 | Reverse movement threshold | Radius above 70 pixels |
 | Ball loss timeout | 1 second |
 
-The current source code incorporates a UART interface for the proposed custom motor controller. The original robot demonstrated in the video used direct Raspberry Pi motor control.
+The current implementation uses direct Raspberry Pi GPIO and PWM motor control, with optional UART communication support for future integration with the custom motor controller PCB.
 
 ## Custom Motor Controller PCB
 
