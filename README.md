@@ -101,6 +101,7 @@ The computer vision and navigation software is written in Python.
 | Picamera2 | Raspberry Pi camera interface |
 | NumPy | Numerical operations and image array processing |
 | PySerial | Serial communication for the proposed controller upgrade |
+| gpiozero | GPIO motor control and ultrasonic sensor interfacing |
 
 ### Detection Parameters
 
